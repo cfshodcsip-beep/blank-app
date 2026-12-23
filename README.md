@@ -1,25 +1,35 @@
-# 🎈 Blank app template
+# EduBot – Your Learning Assistant
 
-A simple Streamlit app template for you to modify!
+A beginner-friendly, rule-based educational chatbot built with Python and Streamlit.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+## Files
+- `app.py` – Streamlit chatbot application
+- `requirements.txt` – Python package requirements
 
-### How to run it on your own machine
-
-Prerequisite: install `uv` if you don't already have it.
-
-```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
-```
-
-1. Sync the dependencies
-
+## Run locally
+1. Open Anaconda Prompt.
+2. Activate the environment you use with Spyder:
+   ```bash
+   conda activate base
    ```
-   $ uv sync
+3. Change directory to this project folder:
+   ```bash
+   cd path/to/EduBot_Project
+   ```
+4. Install dependencies:
+   ```bash
+   python -m pip install -r requirements.txt
+   ```
+5. Run:
+   ```bash
+   python -m streamlit run app.py
    ```
 
-2. Run the app
+## Deploy online
+1. Upload `app.py`, `requirements.txt`, and `README.md` to a GitHub repository.
+2. Open https://share.streamlit.io/
+3. Connect GitHub, select the repository and branch.
+4. Set the main file path to `app.py` and deploy.
 
-   ```
-   $ uv run streamlit run streamlit_app.py
-   ```
+## Note
+This starter version is rule-based. It responds to a set of predefined keywords and does not use a generative AI model or require an API key.
